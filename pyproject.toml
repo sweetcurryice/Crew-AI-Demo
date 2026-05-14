@@ -1,0 +1,21 @@
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "demo_crew"
+version = "0.1.0"
+description = "Minimal CrewAI demo — 2-agent haiku writer"
+authors = ["Demo"]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.13"
+crewai = ">=0.152.0"
+python-dotenv = ">=1.0.0"
+
+[tool.poetry.scripts]
+demo_crew = "demo_crew.main:run"
+
+[[tool.poetry.packages]]
+include = "demo_crew"
+from = "src"

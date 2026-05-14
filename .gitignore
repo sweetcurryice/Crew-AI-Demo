@@ -1,0 +1,18 @@
+# Environment variables - never commit secrets
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# CrewAI output
+output/

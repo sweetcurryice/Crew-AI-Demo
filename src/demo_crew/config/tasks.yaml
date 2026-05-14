@@ -1,0 +1,16 @@
+analyze_theme:
+  description: >
+    The user gave the word '{topic}'.
+    Pick ONE specific poetic angle (e.g. a season, emotion, image).
+    Reply in a single sentence, max 15 words.
+  expected_output: "One sentence describing the poetic angle."
+  agent: theme_analyst
+
+write_haiku:
+  description: >
+    Using the theme from the previous analysis, write a haiku.
+    Format: three lines, 5-7-5 syllables. Nothing else.
+  expected_output: "A three-line haiku (5-7-5 syllable pattern)."
+  agent: haiku_poet
+  context:
+    - analyze_theme
